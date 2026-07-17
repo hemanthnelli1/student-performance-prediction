@@ -1,0 +1,12 @@
+{
+  "r2_score": 0.8595,
+  "mae": 3.34,
+  "n_samples": 1200,
+  "coefficients": {
+    "Study_Hours": 5.446,
+    "Attendance": 4.51,
+    "Previous_Marks": 5.501,
+    "Assignment_Score": 5.984
+  },
+  "intercept": 65.997
+}
